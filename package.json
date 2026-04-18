@@ -1,0 +1,20 @@
+{
+  "name": "order-mini-project",
+  "version": "1.0.0",
+  "description": "A small Node.js + Jest project to learn unit tests and test doubles.",
+  "main": "src/services/orderService.js",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "keywords": [
+    "jest",
+    "unit-test",
+    "test-double",
+    "nodejs"
+  ],
+  "author": "kaiwhat",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
